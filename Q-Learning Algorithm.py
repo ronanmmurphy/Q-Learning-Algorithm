@@ -14,6 +14,8 @@ import matplotlib.pyplot as plt
 
 
 
+import utils.transport
+import utils.session
 #set the rows and columns length
 BOARD_ROWS = 5
 BOARD_COLS = 5
